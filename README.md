@@ -18,7 +18,7 @@ I build **AI agent and LLM orchestration systems** (adaptive multi-agent workflo
 
 ## Open-Source Contributions
 
-<!-- OSS_PR_SLOT -->
+- **[open-edge-platform/anomalib](https://github.com/open-edge-platform/anomalib) ([PR #4029](https://github.com/open-edge-platform/anomalib/pull/4029))**: Fixed `AnomalyScoreDistribution.reset()` state leakage across evaluation epochs by clearing accumulated score, anomaly-map, and label buffers alongside `torchmetrics` state tensors, with unit test coverage.
 
 ---
 
